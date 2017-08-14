@@ -8,8 +8,10 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [Erebot](https://github.com/Erebot/Erebot) modular IRC bot
+* [phirc](https://github.com/benphelps/PHP-IRC-Bot) **(2012)** IRC bot
 * [Boris](https://github.com/borisrepl/boris) **(2015)** PHP REPL
-* [phpbitch](https://github.com/drudge/phpbitch) **(2009)** IRC bot framework
+* [phpbitch](https://github.com/drudge/phpbitch) **(2009)** IRC bot
 * [Composer](https://github.com/composer/composer)
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
@@ -25,6 +27,7 @@ Each category is sorted by date added, descending.
 * [Dice](https://github.com/Level-2/Dice) dependency injection container
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 ## Other components
+* [docopt](https://github.com/docopt/docopt.php) CLI arg parser
 * [Doctrine Inflector](https://github.com/doctrine/inflector) knows how to make any English word plural or singular
 * [Urlify](https://github.com/mmucklo/urlify) **(2015)** creates URL-safe slugs from text
 * [getopts](https://github.com/alexkazik/getopts) **(2016)** is a better alternative to PHP's getopt
@@ -52,10 +55,14 @@ Each category is sorted by date added, descending.
 * [Minicart](https://github.com/jeffharrell/minicart) **(2015)** improves PayPal shopping cart integration
 ## jQuery libraries
 
+# Web front-end packages
+* [Flat UI Free design framework](https://github.com/designmodo/Flat-UI) (html/css3/less/js) based on Bootstrap
+
 # Ruby
 * [Diaspora](https://github.com/diaspora/diaspora)
 
 # C
+* [PHP](https://github.com/php/php-src) language
 * [HexChat](https://github.com/hexchat/hexchat)
 
 # C#
