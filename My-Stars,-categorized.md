@@ -1,5 +1,29 @@
 Each category is sorted by date added, descending.
 
+# Table of contents
+* [PHP](#php)
+  * [Applications](#applications)
+    * [Web](#web)
+    * [CLI](#cli)
+  * [Frameworks](#frameworks)
+  * [Framework components](#framework-components)
+  * [Other components](#other-components)
+  * [Design patterns](#design-patterns)
+  * [Code analysis tools](#code-analysis-tools)
+  * [Other tools](#other-tools)
+* [Sass / SCSS](#sass--scss)
+* [CSS](#css)
+* [JS](#js)
+  * [Vanilla libraries](#vanilla-libraries)
+  * [jQuery libraries](#jquery-libraries)
+* [Web front-end packages](#web-front-end-packages)
+* [Ruby](#ruby)
+* [C](#c)
+* [C#](#c-1)
+* [Github](#github)
+* [Linux](#linux)
+* [Educational](#educational)
+
 # PHP
 ## Applications
 ### Web
@@ -26,6 +50,7 @@ Each category is sorted by date added, descending.
 * [Doctrine2 ORM](https://github.com/doctrine/doctrine2)
 * [Dice](https://github.com/Level-2/Dice) dependency injection container
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
+
 ## Other components
 * [docopt](https://github.com/docopt/docopt.php) CLI arg parser
 * [Doctrine Inflector](https://github.com/doctrine/inflector) knows how to make any English word plural or singular
@@ -38,7 +63,7 @@ Each category is sorted by date added, descending.
 ## Design patterns
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
-## Analysis tools
+## Code analysis tools
 
 ## Other tools
 * [Styling](https://github.com/Erebot/Styling) API for IRC messages
