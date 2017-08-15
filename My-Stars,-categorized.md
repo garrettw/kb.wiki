@@ -32,6 +32,7 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [Cachet](https://github.com/CachetHQ/Cachet) status page system
 * [phpfreechat](https://github.com/kerphi/phpfreechat) **(2016)** is a live chat server you can embed into your website
 * [MyBB](https://github.com/mybb/mybb) the most advanced free PHP forum software
 * [SlimStarter](https://github.com/xsanisty/SlimStarter) **(2016)** is a starter app built on Slim framework
@@ -57,6 +58,8 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [Enabler](https://github.com/ssola/enabler) **(2014)** feature flag library
+* [Matryoshka](https://github.com/iFixit/Matryoshka) **(2016)** multi-driver cache library
 * [Sabre-HTTP](https://github.com/fruux/sabre-http) request/response library
 * [Maphper](https://github.com/Level-2/Maphper) is an ORM using the Data Mapper design pattern
 * [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
@@ -69,6 +72,12 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Other components
+* [PHP Functional](https://github.com/widmogrod/php-functional) programming elements - Functors, Applicative Functors and Monads
+* [SuperClosure](https://github.com/jeremeamia/super_closure) serializes closures
+* [Icicle](https://github.com/icicleio/icicle) helps you write async code using normal synchronous code techniques
+* [RegExpBuilder](https://github.com/gherkins/regexpbuilderphp) human-readable regular expressions
+* [THA Hooks Interface](https://github.com/ThematoSoup/THA-Hooks-Interface) **(2014)** plugin for WordPress
+* [Theme Hook Alliance](https://github.com/zamoose/themehookalliance) **(2016)** a consistent set of entry points to allow for easy customization and altering of functionality by WordPress theme and plugin developers
 * [ObjectivePHP](https://github.com/teendev/ObjectivePHP) makes PHP OO with Collection and String classes
 * [Pharborist](https://github.com/grom358/pharborist) **(2015)** queries and transforms source code via tree operations
 * [IPN](https://github.com/rogierkn/IPN) is a PayPal library
@@ -91,6 +100,7 @@ Each category is sorted by date added, descending.
 ## Code analysis tools
 
 ## Other tools
+* [Belt](https://github.com/ilya-dev/belt) **(2014)** tools for PHP devs
 * [Axel](https://github.com/Level-2/Axel) is a class autoloader for PHP
 * [NoF5](https://github.com/TomBZombie/NoF5) **(2015)** automatically makes your browser reload the web page you're working on when you save changes to the file
 * [Styling](https://github.com/Erebot/Styling) API for IRC messages
@@ -99,6 +109,7 @@ Each category is sorted by date added, descending.
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
 
 ## Educational
+* [Awesome PHP stuff](https://github.com/ziadoz/awesome-php)
 * [Learning OOP in PHP](https://github.com/marcelgsantos/learning-oop-in-php)
 * [clearPHP](https://github.com/dseguy/clearPHP) a reference for writing clear PHP code
 * [PHPEmbark Curriculum](https://github.com/PHPEmbark/curriculum) **(2016)**
@@ -111,6 +122,9 @@ Each category is sorted by date added, descending.
 ## Vanilla libraries
 * [Minicart](https://github.com/jeffharrell/minicart) **(2015)** improves PayPal shopping cart integration
 ## jQuery libraries
+* [File Upload](https://github.com/blueimp/jQuery-File-Upload) widget
+## Other
+* [uBlock](https://github.com/chrisaljoudi/uBlock) ad blocker
 
 # Node apps
 * [xTuple](https://github.com/xtuple/xtuple-admin-utility) ERP+CRM (server installer)
@@ -124,6 +138,8 @@ Each category is sorted by date added, descending.
 * [Diaspora](https://github.com/diaspora/diaspora)
 
 # Python
+* [Tilde Description Protocol](https://github.com/williamjacksn/tilde-description-protocol) **(2015)** generates a JSON server info document
+* [0bin](https://github.com/sametmax/0bin) client-side encrypted pastebin
 * [QuickRent](https://github.com/mRokita/QuickRent) helps you rent a _Digital Paint: Paintball 2_ match server 
 
 # C
@@ -144,7 +160,14 @@ Each category is sorted by date added, descending.
 
 # Linux
 
+# macOS
+* [dotfiles](https://github.com/mathiasbynens/dotfiles) sensible hacker defaults
+
 # Educational
+* [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
+* [HTML Best Practices](https://github.com/hail2u/html-best-practices) for writing maintainable and scalable HTML documents
+* [.htaccess snippets](https://github.com/phanan/htaccess) **(2016)**
+* [Free software testing books](https://github.com/ligurio/free-software-testing-books)
 * [What happens when](https://github.com/alex/what-happens-when) you type google.com into your browser and press enter? An interview question answered.
 * [justdelete.me](https://github.com/justdeleteme/justdelete.me) tells you where to go to delete your accounts from web services
 * [tilde.club](https://github.com/tildeclub/tilde.club) **(2015)** code and docs for setting up a server
