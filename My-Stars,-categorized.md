@@ -32,6 +32,8 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [phpfreechat](https://github.com/kerphi/phpfreechat) **(2016)** is a live chat server you can embed into your website
+* [MyBB](https://github.com/mybb/mybb) the most advanced free PHP forum software
 * [SlimStarter](https://github.com/xsanisty/SlimStarter) **(2016)** is a starter app built on Slim framework
 * [Pattern Lab](https://github.com/pattern-lab/patternlab-php) **(2016)** is a UI prototyping tool using atomic design principles
 * [Viper7's Deployable PHP Codepad](https://github.com/Viper-7/Deployable-PHP-Codepad)
@@ -47,6 +49,7 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [FlexPHP](https://github.com/flexphp/FlexPHP) **(2016)** MVC framework that enforces best practices
 * [Bone](https://github.com/delboy1978uk/bone) MVC framework
 * [Agile UI](http://github.com/atk4/ui) front-end framework in PHP
 * [Agile Data](http://github.com/atk4/data) back-end/data access framework
@@ -66,6 +69,7 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Other components
+* [ObjectivePHP](https://github.com/teendev/ObjectivePHP) makes PHP OO with Collection and String classes
 * [Pharborist](https://github.com/grom358/pharborist) **(2015)** queries and transforms source code via tree operations
 * [IPN](https://github.com/rogierkn/IPN) is a PayPal library
 * [Faker](https://github.com/fzaninotto/Faker) generates fake data for testing purposes
@@ -95,6 +99,8 @@ Each category is sorted by date added, descending.
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
 
 ## Educational
+* [Learning OOP in PHP](https://github.com/marcelgsantos/learning-oop-in-php)
+* [clearPHP](https://github.com/dseguy/clearPHP) a reference for writing clear PHP code
 * [PHPEmbark Curriculum](https://github.com/PHPEmbark/curriculum) **(2016)**
 
 # Sass / SCSS
@@ -139,6 +145,8 @@ Each category is sorted by date added, descending.
 # Linux
 
 # Educational
+* [What happens when](https://github.com/alex/what-happens-when) you type google.com into your browser and press enter? An interview question answered.
+* [justdelete.me](https://github.com/justdeleteme/justdelete.me) tells you where to go to delete your accounts from web services
 * [tilde.club](https://github.com/tildeclub/tilde.club) **(2015)** code and docs for setting up a server
 * [HH personal sites](https://github.com/HackathonHackers/personal-sites)
 * [HH fb groups](https://github.com/HackathonHackers/groups)
