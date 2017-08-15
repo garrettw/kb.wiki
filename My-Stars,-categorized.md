@@ -19,7 +19,8 @@ Each category is sorted by date added, descending.
 * [Web front-end packages](#web-front-end-packages)
 * [Ruby](#ruby)
 * [C](#c)
-* [C#](#c-1)
+* [C++](#c-1)
+* [C#](#c-2)
 * [Pascal](#pascal)
 * [Github](#github)
 * [Linux](#linux)
@@ -44,12 +45,15 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [Bone](https://github.com/delboy1978uk/bone) MVC framework
 * [Agile UI](http://github.com/atk4/ui) front-end framework in PHP
 * [Agile Data](http://github.com/atk4/data) back-end/data access framework
 * [Directus](https://github.com/directus/directus) API-driven CMS
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [Sabre-HTTP](https://github.com/fruux/sabre-http) request/response library
+* [Maphper](https://github.com/Level-2/Maphper) is an ORM using the Data Mapper design pattern
 * [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
 * [Respect Relational](https://github.com/Respect/Relational) **(2015)** ORM
 * [Respect Rest](https://github.com/Respect/Rest) **(2016)** controller/API
@@ -60,6 +64,7 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Other components
+* [Pharborist](https://github.com/grom358/pharborist) **(2015)** queries and transforms source code via tree operations
 * [IPN](https://github.com/rogierkn/IPN) is a PayPal library
 * [Faker](https://github.com/fzaninotto/Faker) generates fake data for testing purposes
 * [Debug bar](https://github.com/maximebf/php-debugbar)
@@ -74,15 +79,21 @@ Each category is sorted by date added, descending.
 * [PHP Stream Objects](https://github.com/Viper-7/PSO)
 
 ## Design patterns
+* [ADR](https://github.com/pmjones/adr)
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
 ## Code analysis tools
 
 ## Other tools
+* [Axel](https://github.com/Level-2/Axel) is a class autoloader for PHP
+* [NoF5](https://github.com/TomBZombie/NoF5) **(2015)** automatically makes your browser reload the web page you're working on when you save changes to the file
 * [Styling](https://github.com/Erebot/Styling) API for IRC messages
 * [DonatJ's CLI toolkit](https://github.com/donatj/CLI-Toolkit)
 * [Recki-CT](https://github.com/google/recki-ct) **(2014)** compiler toolkit for PHP
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
+
+## Educational
+* [PHPEmbark Curriculum](https://github.com/PHPEmbark/curriculum) **(2016)**
 
 # Sass / SCSS
 
@@ -93,16 +104,27 @@ Each category is sorted by date added, descending.
 * [Minicart](https://github.com/jeffharrell/minicart) **(2015)** improves PayPal shopping cart integration
 ## jQuery libraries
 
+# Node apps
+* [xTuple](https://github.com/xtuple/xtuple-admin-utility) ERP+CRM (server installer)
+
 # Web front-end packages
+* [Startup framework](https://github.com/designmodo/startup-demo) for designing a site for your startup
 * [Flat UI Free design framework](https://github.com/designmodo/Flat-UI) (html/css3/less/js) based on Bootstrap
 
 # Ruby
 * [OpenSkedge2](https://github.com/OfficeStack/OpenSkedge2) schedule management for businesses
 * [Diaspora](https://github.com/diaspora/diaspora)
 
+# Python
+* [QuickRent](https://github.com/mRokita/QuickRent) helps you rent a _Digital Paint: Paintball 2_ match server 
+
 # C
 * [PHP](https://github.com/php/php-src) language
 * [HexChat](https://github.com/hexchat/hexchat)
+
+# C++
+* [Sal](https://github.com/LemonPi/sal) **(2016)** algorithms and data structures
+* [xTuple](https://github.com/xtuple/qt-client) desktop client
 
 # C#
 * [SmartIrc4Net](https://github.com/meebey/SmartIrc4net)
@@ -115,6 +137,10 @@ Each category is sorted by date added, descending.
 # Linux
 
 # Educational
+* [tilde.club](https://github.com/tildeclub/tilde.club) **(2015)** code and docs for setting up a server
+* [HH personal sites](https://github.com/HackathonHackers/personal-sites)
+* [HH fb groups](https://github.com/HackathonHackers/groups)
+* [Hackathon Organizer Guide](https://github.com/hellyeah/hackathon-organizer-guide) **(2014)**
 
 # Specs
 * [TOML](https://github.com/toml-lang/toml) language for configuration files
