@@ -63,6 +63,8 @@ Each category is sorted by date added, descending.
 ## Framework components
 * [Enabler](https://github.com/ssola/enabler) **(2014)** feature flag library
 * [Matryoshka](https://github.com/iFixit/Matryoshka) **(2016)** multi-driver cache library
+* [Spot](https://github.com/spotorm/spot2) Data Mapper ORM
+* [Request](https://github.com/hinchley/Request) **(2012)** HTTP wrapper
 * [Sabre-HTTP](https://github.com/fruux/sabre-http) request/response library
 * [Maphper](https://github.com/Level-2/Maphper) is an ORM using the Data Mapper design pattern
 * [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
