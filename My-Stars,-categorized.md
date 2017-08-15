@@ -17,6 +17,8 @@ Each category is sorted by date added, descending.
 * [JS](#js)
   * [Vanilla libraries](#vanilla-libraries)
   * [jQuery libraries](#jquery-libraries)
+  * [Other](#other)
+* [Node apps](#node-apps)
 * [Web front-end packages](#web-front-end-packages)
 * [Ruby](#ruby)
 * [Python](#python)
@@ -26,6 +28,7 @@ Each category is sorted by date added, descending.
 * [Pascal](#pascal)
 * [Github](#github)
 * [Linux](#linux)
+* [macOS](#macos)
 * [Educational](#educational-1)
 * [Specs](#specs)
 
