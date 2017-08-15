@@ -11,6 +11,7 @@ Each category is sorted by date added, descending.
   * [Design patterns](#design-patterns)
   * [Code analysis tools](#code-analysis-tools)
   * [Other tools](#other-tools)
+  * [Educational](#educational)
 * [Sass / SCSS](#sass--scss)
 * [CSS](#css)
 * [JS](#js)
@@ -18,13 +19,14 @@ Each category is sorted by date added, descending.
   * [jQuery libraries](#jquery-libraries)
 * [Web front-end packages](#web-front-end-packages)
 * [Ruby](#ruby)
+* [Python](#python)
 * [C](#c)
 * [C++](#c-1)
 * [C#](#c-2)
 * [Pascal](#pascal)
 * [Github](#github)
 * [Linux](#linux)
-* [Educational](#educational)
+* [Educational](#educational-1)
 * [Specs](#specs)
 
 # PHP
