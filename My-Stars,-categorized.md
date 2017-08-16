@@ -35,6 +35,7 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [Phabricator](https://github.com/phacility/phabricator) software engineering platform; like Github meets Trello/Asana/etc.
 * [Cachet](https://github.com/CachetHQ/Cachet) status page system
 * [phpfreechat](https://github.com/kerphi/phpfreechat) **(2016)** is a live chat server you can embed into your website
 * [MyBB](https://github.com/mybb/mybb) the most advanced free PHP forum software
@@ -45,6 +46,7 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [Phergie](https://github.com/phergie/phergie-irc-bot-react) **(2016)** IRC bot built on React
 * [Erebot](https://github.com/Erebot/Erebot) modular IRC bot
 * [phirc](https://github.com/benphelps/PHP-IRC-Bot) **(2012)** IRC bot
 * [Boris](https://github.com/borisrepl/boris) **(2015)** PHP REPL
@@ -53,6 +55,11 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [Arya](https://github.com/rdlowrey/arya) **(2015)** minimalist web framework
+* [Amp](https://github.com/amphp/amp) non-blocking concurrency framework for apps
+* [Zikula](https://github.com/zikula/core) RAD framework
+* [mu](https://github.com/jeremeamia/mu) **(2015)** a PHP framework in 4 lines of code
+* [BEAR.Sunday](https://github.com/bearsunday/BEAR.Sunday) resource-oriented framework with REST, DI, and AOP
 * [FlexPHP](https://github.com/flexphp/FlexPHP) **(2016)** MVC framework that enforces best practices
 * [Bone](https://github.com/delboy1978uk/bone) MVC framework
 * [Agile UI](http://github.com/atk4/ui) front-end framework in PHP
@@ -61,6 +68,9 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [Auryn](https://github.com/rdlowrey/auryn) IoC dependency injector
+* [FastRoute](https://github.com/nikic/FastRoute) by nikic
+* [Tardis](https://github.com/computeiros/Tardis) **(2016)** multi-driver cache library
 * [Enabler](https://github.com/ssola/enabler) **(2014)** feature flag library
 * [Matryoshka](https://github.com/iFixit/Matryoshka) **(2016)** multi-driver cache library
 * [Spot](https://github.com/spotorm/spot2) Data Mapper ORM
@@ -77,6 +87,14 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Other components
+* [Archer](https://github.com/IcecaveStudios/archer) **(2016)** library for standardizing PHP unit testing, continuous integration, and documentation behavior across multiple projects
+* [WP-ORM](https://github.com/brandonwamboldt/wp-orm) **(newer forks available)** ORM library for WordPress
+* [PHPSandbox](https://github.com/Corveda/PHPSandbox) **(2016)** prevents sandboxed code from running unsafe code
+* [pthreads](https://github.com/krakjoe/pthreads) threading extension for PHP
+* [ri](https://github.com/qw3rtman/ri-php) **(2015)** relative intensity algorithm; helps you see trends in your data by sorting values into tiers that are generated relative to each other
+* [Algorithm](https://github.com/morrisonlevi/Algorithm) composable algorithms for PHP 7+
+* [scalar objects](https://github.com/nikic/scalar_objects) adds support for method calls on primitive types (PHP extension)
+* [Browser.php](https://github.com/MASNathan/Browser.php) **(2016)** detects the user's browser and platform via the user agent
 * [PHP Functional](https://github.com/widmogrod/php-functional) programming elements - Functors, Applicative Functors and Monads
 * [SuperClosure](https://github.com/jeremeamia/super_closure) serializes closures
 * [Icicle](https://github.com/icicleio/icicle) helps you write async code using normal synchronous code techniques
@@ -103,8 +121,12 @@ Each category is sorted by date added, descending.
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
 ## Code analysis tools
+* [Kint](https://github.com/kint-php/kint) debugging helper
 
 ## Other tools
+* [phpDox](https://github.com/theseer/phpdox) documentation generator using standard technology (SRC, DOCBLOCK, XML and XSLT)
+* [Sami](https://github.com/FriendsOfPHP/Sami) an API documentation generator
+* [flip](https://github.com/billschaller/flip) **(2016)** a table flipping emoji -- much useless
 * [Belt](https://github.com/ilya-dev/belt) **(2014)** tools for PHP devs
 * [Axel](https://github.com/Level-2/Axel) is a class autoloader for PHP
 * [NoF5](https://github.com/TomBZombie/NoF5) **(2015)** automatically makes your browser reload the web page you're working on when you save changes to the file
@@ -114,6 +136,8 @@ Each category is sorted by date added, descending.
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
 
 ## Educational
+* [PHP DI Benchmarks](https://github.com/TomBZombie/php-dependency-injection-benchmarks) **(2016)**
+* [PHP the Right Way](https://github.com/codeguy/php-the-right-way)
 * [Awesome PHP stuff](https://github.com/ziadoz/awesome-php)
 * [Learning OOP in PHP](https://github.com/marcelgsantos/learning-oop-in-php)
 * [clearPHP](https://github.com/dseguy/clearPHP) a reference for writing clear PHP code
@@ -127,8 +151,10 @@ Each category is sorted by date added, descending.
 ## Vanilla libraries
 * [Minicart](https://github.com/jeffharrell/minicart) **(2015)** improves PayPal shopping cart integration
 ## jQuery libraries
+* [HTML-GL](https://github.com/PixelsCommander/HTML-GL) renders HTML/CSS using WebGL for better performance
 * [File Upload](https://github.com/blueimp/jQuery-File-Upload) widget
 ## Other
+* [HIDTB](https://github.com/yefim/HIDTB) **(2015)** checks whether you've downloaded a file before in Chrome
 * [uBlock](https://github.com/chrisaljoudi/uBlock) ad blocker
 
 # Node apps
@@ -169,6 +195,8 @@ Each category is sorted by date added, descending.
 * [dotfiles](https://github.com/mathiasbynens/dotfiles) sensible hacker defaults
 
 # Educational
+* [InterviewThis](https://github.com/ChiperSoft/InterviewThis) list of developer questions to ask prospective employers
+* [free programming books](https://github.com/EbookFoundation/free-programming-books)
 * [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
 * [HTML Best Practices](https://github.com/hail2u/html-best-practices) for writing maintainable and scalable HTML documents
 * [.htaccess snippets](https://github.com/phanan/htaccess) **(2016)**
