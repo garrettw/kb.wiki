@@ -7,7 +7,7 @@ Each category is sorted by date added, descending.
     * [CLI](#cli)
   * [Frameworks](#frameworks)
   * [Framework components](#framework-components)
-  * [Other components](#other-components)
+  * [Misc. libraries](#misc-libraries)
   * [Design patterns](#design-patterns)
   * [Code analysis tools](#code-analysis-tools)
   * [Other tools](#other-tools)
@@ -17,11 +17,13 @@ Each category is sorted by date added, descending.
 * [JS](#js)
   * [Vanilla libraries](#vanilla-libraries)
   * [jQuery libraries](#jquery-libraries)
+  * [JSON](#json)
   * [Other](#other)
 * [Node apps](#node-apps)
 * [Web front-end packages](#web-front-end-packages)
 * [Ruby](#ruby)
 * [Python](#python)
+* [Go](#go)
 * [C](#c)
 * [C++](#c-1)
 * [C#](#c-2)
@@ -29,12 +31,14 @@ Each category is sorted by date added, descending.
 * [Github](#github)
 * [Linux](#linux)
 * [macOS](#macos)
+* [Windows](#windows)
 * [Educational](#educational-1)
 * [Specs](#specs)
 
 # PHP
 ## Applications
 ### Web
+* [Radar.Project](https://github.com/radarphp/Radar.Project) skeleton app using Radar ADR framework
 * [Phabricator](https://github.com/phacility/phabricator) software engineering platform; like Github meets Trello/Asana/etc.
 * [Cachet](https://github.com/CachetHQ/Cachet) status page system
 * [phpfreechat](https://github.com/kerphi/phpfreechat) **(2016)** is a live chat server you can embed into your website
@@ -46,6 +50,7 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [XIRC2](https://github.com/STJrInuyasha/XIRC2) IRC bot framework
 * [Phergie](https://github.com/phergie/phergie-irc-bot-react) **(2016)** IRC bot built on React
 * [Erebot](https://github.com/Erebot/Erebot) modular IRC bot
 * [phirc](https://github.com/benphelps/PHP-IRC-Bot) **(2012)** IRC bot
@@ -55,6 +60,7 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [API Platform](https://github.com/api-platform/api-platform) easily creates API-first projects without compromising extensibility and flexibility
 * [Arya](https://github.com/rdlowrey/arya) **(2015)** minimalist web framework
 * [Amp](https://github.com/amphp/amp) non-blocking concurrency framework for apps
 * [Zikula](https://github.com/zikula/core) RAD framework
@@ -68,6 +74,9 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [Artax](https://github.com/amphp/artax) async HTTP/1.1 client for the Amp framework
+* [Relay](https://github.com/relayphp/Relay.Relay) PSR-7 middleware dispatcher
+* [Gatekeeper](https://github.com/psecio/gatekeeper) **(2016)** authentication and authorization library
 * [Auryn](https://github.com/rdlowrey/auryn) IoC dependency injector
 * [FastRoute](https://github.com/nikic/FastRoute) by nikic
 * [Tardis](https://github.com/computeiros/Tardis) **(2016)** multi-driver cache library
@@ -86,7 +95,16 @@ Each category is sorted by date added, descending.
 * [Dice](https://github.com/Level-2/Dice) dependency injection container
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
-## Other components
+## Misc. libraries
+* [StrictPHP](https://github.com/Roave/StrictPhp) **(2015)** AOP-based strict type checks
+* [Bernard](https://github.com/bernardphp/bernard) creates background processing jobs using multiple possible drivers
+* [Commando](https://github.com/nategood/commando) elegant CLI library
+* [PHP Parser](https://github.com/nikic/PHP-Parser) parses PHP using PHP
+* [morse](https://github.com/drewm/morse) feature detection library for PHP code that needs to run in multiple different environments
+* [imanee](https://github.com/imanee/imanee) **(2016)** image manipulation library
+* [CLImate](https://github.com/thephpleague/climate) CLI toolkit
+* [pharext](https://github.com/pharext/pharext) **(2016)** distribute your PHP extension as self-installing phar executable
+* [PHAR Updater](https://github.com/humbug/phar-updater)
 * [Archer](https://github.com/IcecaveStudios/archer) **(2016)** library for standardizing PHP unit testing, continuous integration, and documentation behavior across multiple projects
 * [WP-ORM](https://github.com/brandonwamboldt/wp-orm) **(newer forks available)** ORM library for WordPress
 * [PHPSandbox](https://github.com/Corveda/PHPSandbox) **(2016)** prevents sandboxed code from running unsafe code
@@ -117,6 +135,7 @@ Each category is sorted by date added, descending.
 * [PHP Stream Objects](https://github.com/Viper-7/PSO)
 
 ## Design patterns
+* [Container Interop](https://github.com/container-interop/container-interop) sets a standard interface for DICs
 * [ADR](https://github.com/pmjones/adr)
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
@@ -136,6 +155,8 @@ Each category is sorted by date added, descending.
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
 
 ## Educational
+* [User Agent Parser Benchmarks](https://github.com/kenjis/user-agent-parser-benchmarks) **(2015)**
+* [PHP ORM Benchmarks](https://github.com/kenjis/php-orm-benchmark) **(2015)**
 * [PHP DI Benchmarks](https://github.com/TomBZombie/php-dependency-injection-benchmarks) **(2016)**
 * [PHP the Right Way](https://github.com/codeguy/php-the-right-way)
 * [Awesome PHP stuff](https://github.com/ziadoz/awesome-php)
@@ -149,10 +170,14 @@ Each category is sorted by date added, descending.
 
 # JS
 ## Vanilla libraries
+* [CSS Element Queries](https://github.com/NativeScript/NativeScript) polyfill for element-based media-queries
+* [NativeScript](https://github.com/NativeScript/NativeScript) framework for building truly native mobile apps
 * [Minicart](https://github.com/jeffharrell/minicart) **(2015)** improves PayPal shopping cart integration
 ## jQuery libraries
 * [HTML-GL](https://github.com/PixelsCommander/HTML-GL) renders HTML/CSS using WebGL for better performance
 * [File Upload](https://github.com/blueimp/jQuery-File-Upload) widget
+## JSON
+* [Country JSON](https://github.com/samayo/country-json) helpful world data of each country
 ## Other
 * [HIDTB](https://github.com/yefim/HIDTB) **(2015)** checks whether you've downloaded a file before in Chrome
 * [uBlock](https://github.com/chrisaljoudi/uBlock) ad blocker
@@ -172,6 +197,9 @@ Each category is sorted by date added, descending.
 * [Tilde Description Protocol](https://github.com/williamjacksn/tilde-description-protocol) **(2015)** generates a JSON server info document
 * [0bin](https://github.com/sametmax/0bin) client-side encrypted pastebin
 * [QuickRent](https://github.com/mRokita/QuickRent) helps you rent a _Digital Paint: Paintball 2_ match server 
+
+# Go
+* [CockroachDB](https://github.com/cockroachdb/cockroach) open source, cloud-native SQL database
 
 # C
 * [PHP](https://github.com/php/php-src) language
@@ -194,7 +222,14 @@ Each category is sorted by date added, descending.
 # macOS
 * [dotfiles](https://github.com/mathiasbynens/dotfiles) sensible hacker defaults
 
+# Windows
+* [GDIPP](https://github.com/CoolOppo/GDIPP) **(2015)** improved replacement for Windows' text rendering engine
+
 # Educational
+* [iOS Guides](https://github.com/codepath/ios_guides) **(2016)**
+* [OS Tutorial](https://github.com/cfenollosa/os-tutorial) how to create an operating system from scratch
+* [Awesome AppSec](https://github.com/paragonie/awesome-appsec) resources for learning about application security
+* [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
 * [InterviewThis](https://github.com/ChiperSoft/InterviewThis) list of developer questions to ask prospective employers
 * [free programming books](https://github.com/EbookFoundation/free-programming-books)
 * [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
@@ -209,4 +244,6 @@ Each category is sorted by date added, descending.
 * [Hackathon Organizer Guide](https://github.com/hellyeah/hackathon-organizer-guide) **(2014)**
 
 # Specs
+* [Siren](https://github.com/kevinswiber/siren) Structured Interface for Representing ENtities - a hypermedia specification
+* [JSON API](https://github.com/json-api/json-api)
 * [TOML](https://github.com/toml-lang/toml) language for configuration files
