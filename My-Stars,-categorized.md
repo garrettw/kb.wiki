@@ -38,6 +38,8 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [Flarum](https://github.com/flarum/flarum) delightfully simple forum software
+* [Leantime](https://github.com/Leantime/leantime) **(2016)** project management designed for small teams and companies; tasks, projects, timesheets and leads
 * [PHP Mentoring web app](https://github.com/phpmentoring/webapp) matching engine
 * [Phorkie](https://github.com/cweiske/phorkie) pastebin app that uses git repos
 * [Radar.Project](https://github.com/radarphp/Radar.Project) skeleton app using Radar ADR framework
@@ -52,6 +54,7 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [Wild](https://github.com/WildPHP/Wild-IRC-Bot) IRC bot
 * [GoTTY](https://github.com/yudai/gotty) shares your terminal as a web app
 * [Toad](https://github.com/Jamonek/Toad) **(2015)** old IRC bot using SmartIRC class
 * [XIRC2](https://github.com/STJrInuyasha/XIRC2) IRC bot framework
@@ -64,6 +67,7 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [Cilex](https://github.com/Cilex/Cilex) lightweight framework for creating CLI scripts, inspired by Silex
 * [Autarky](https://github.com/autarky/framework) minimal PHP framework for self-sufficient developers
 * [API Platform](https://github.com/api-platform/api-platform) easily creates API-first projects without compromising extensibility and flexibility
 * [Arya](https://github.com/rdlowrey/arya) **(2015)** minimalist web framework
@@ -79,6 +83,8 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [Arbiter](https://github.com/arbiterphp/Arbiter.Arbiter) PSR-7 Action system for Action-Domain-Responder
+* [zend-expressive](https://github.com/zendframework/zend-expressive) PSR-7 middleware in minutes
 * [file](https://github.com/amphp/file) allows non-blocking access to the filesystem for Amp
 * [Whoops](https://github.com/filp/whoops) PHP errors for cool kids
 * [Phroute](https://github.com/mrjgreen/phroute) super fast PHP router, with route parameters, restful controllers, filters and reverse routing
@@ -106,6 +112,9 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Misc. libraries
+* [AWS SDK](https://github.com/aws/aws-sdk-php)
+* [Stauros](https://github.com/ircmaxell/Stauros) XSS sanitization library
+* [Thruway](https://github.com/voryx/Thruway) Client and Router Library for Autobahn and WAMP (Web Application Messaging Protocol) for Real-Time Application Messaging
 * [Teapot](https://github.com/shrikeh/teapot)
 * [HTTP Status](https://github.com/lukasoppermann/http-status) **(2016)** minimal package for working with HTTP status codes and messages
 * [Console](https://github.com/webmozart/console) CLI toolkit
@@ -160,6 +169,7 @@ Each category is sorted by date added, descending.
 * [Kint](https://github.com/kint-php/kint) debugging helper
 
 ## Other tools
+* [Static Review](https://github.com/sjparkinson/static-review) extendible framework for version control hooks
 * [PHP Autoload Builder](https://github.com/theseer/Autoload) lightweight namespace-aware autoload generator and phar archive builder 
 * [PHP Compiler](https://github.com/ircmaxell/php-compiler) **(2015)** compiles php code.
 * [phpDox](https://github.com/theseer/phpdox) documentation generator using standard technology (SRC, DOCBLOCK, XML and XSLT)
@@ -186,6 +196,7 @@ Each category is sorted by date added, descending.
 # Sass / SCSS
 
 # CSS
+* [Writ](https://github.com/programble/writ) **(2016)** opinionated, classless styles for semantic HTML
 * [Resizing navigation menu](https://github.com/kickdrop/resizing-navigation-menu) **(2014)** includes jQuery snippet
 
 # JS
@@ -222,7 +233,11 @@ Each category is sorted by date added, descending.
 # Go
 * [CockroachDB](https://github.com/cockroachdb/cockroach) open source, cloud-native SQL database
 
+# Java
+* [Android Lollipop exercise](https://github.com/codepath/android-lollipop-exercise)
+
 # C
+* [Tox](https://github.com/irungentoo/toxcore) secure configuration-free P2P Skype replacement
 * [User Operations for Zend](https://github.com/krakjoe/uopz) PHP extension focused on providing utilities to aid with unit testing PHP code
 * [pthreads](https://github.com/krakjoe/pthreads) threading extension for PHP
 * [scalar objects](https://github.com/nikic/scalar_objects) adds support for method calls on primitive types (PHP extension)
@@ -252,6 +267,10 @@ Each category is sorted by date added, descending.
 * [GDIPP](https://github.com/CoolOppo/GDIPP) **(2015)** improved replacement for Windows' text rendering engine
 
 # Educational
+* [Awesome Electron](https://github.com/sindresorhus/awesome-electron) guides
+* [Android Guides](https://github.com/codepath/android_guides)
+* [Objective-C iOS Guides](https://github.com/codepath/objc_ios_guides) **(2014)**
+* [Engineering blogs](https://github.com/sumodirjo/engineering-blogs) of startup and enterprise companies
 * [Learn TT](https://github.com/jozefg/learn-tt) resources for learning type theory and adjacent fields
 * [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) that have a high probability of causing issues when used as user-input data
 * [iOS Guides](https://github.com/codepath/ios_guides) **(2016)**
