@@ -38,6 +38,8 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [PHP Mentoring web app](https://github.com/phpmentoring/webapp) matching engine
+* [Phorkie](https://github.com/cweiske/phorkie) pastebin app that uses git repos
 * [Radar.Project](https://github.com/radarphp/Radar.Project) skeleton app using Radar ADR framework
 * [Phabricator](https://github.com/phacility/phabricator) software engineering platform; like Github meets Trello/Asana/etc.
 * [Cachet](https://github.com/CachetHQ/Cachet) status page system
@@ -50,6 +52,8 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [GoTTY](https://github.com/yudai/gotty) shares your terminal as a web app
+* [Toad](https://github.com/Jamonek/Toad) **(2015)** old IRC bot using SmartIRC class
 * [XIRC2](https://github.com/STJrInuyasha/XIRC2) IRC bot framework
 * [Phergie](https://github.com/phergie/phergie-irc-bot-react) **(2016)** IRC bot built on React
 * [Erebot](https://github.com/Erebot/Erebot) modular IRC bot
@@ -60,6 +64,7 @@ Each category is sorted by date added, descending.
 * [TwIRCd](https://github.com/kore/twircd) **(2010)** proxies Twitter through an IRC server, so that you can read, search and update Twitter using your IRC client
 
 ## Frameworks
+* [Autarky](https://github.com/autarky/framework) minimal PHP framework for self-sufficient developers
 * [API Platform](https://github.com/api-platform/api-platform) easily creates API-first projects without compromising extensibility and flexibility
 * [Arya](https://github.com/rdlowrey/arya) **(2015)** minimalist web framework
 * [Amp](https://github.com/amphp/amp) non-blocking concurrency framework for apps
@@ -74,6 +79,11 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
+* [file](https://github.com/amphp/file) allows non-blocking access to the filesystem for Amp
+* [Whoops](https://github.com/filp/whoops) PHP errors for cool kids
+* [Phroute](https://github.com/mrjgreen/phroute) super fast PHP router, with route parameters, restful controllers, filters and reverse routing
+* [Walkway](https://github.com/mindplay-dk/walkway) **(2016)** elegant, modular router
+* [Analogue](https://github.com/analogueorm/analogue) Data Mapper ORM
 * [Artax](https://github.com/amphp/artax) async HTTP/1.1 client for the Amp framework
 * [Relay](https://github.com/relayphp/Relay.Relay) PSR-7 middleware dispatcher
 * [Gatekeeper](https://github.com/psecio/gatekeeper) **(2016)** authentication and authorization library
@@ -96,6 +106,13 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Misc. libraries
+* [Teapot](https://github.com/shrikeh/teapot)
+* [HTTP Status](https://github.com/lukasoppermann/http-status) **(2016)** minimal package for working with HTTP status codes and messages
+* [Console](https://github.com/webmozart/console) CLI toolkit
+* [Hoa\Console](https://github.com/hoaproject/Console) CLI library
+* [Token Stream](https://github.com/sebastianbergmann/php-token-stream) wrapper around PHP's tokenizer extension
+* [immutable.php](https://github.com/jkoudys/immutable.php) Immutable collections, well-suited for functional programming and memory-intensive applications
+* [UA-PHP](https://github.com/ua-parser/uap-php) PHP implementation of UA Parser (see [Specs](#specs) for the YAML data)
 * [StrictPHP](https://github.com/Roave/StrictPhp) **(2015)** AOP-based strict type checks
 * [Bernard](https://github.com/bernardphp/bernard) creates background processing jobs using multiple possible drivers
 * [Commando](https://github.com/nategood/commando) elegant CLI library
@@ -108,10 +125,8 @@ Each category is sorted by date added, descending.
 * [Archer](https://github.com/IcecaveStudios/archer) **(2016)** library for standardizing PHP unit testing, continuous integration, and documentation behavior across multiple projects
 * [WP-ORM](https://github.com/brandonwamboldt/wp-orm) **(newer forks available)** ORM library for WordPress
 * [PHPSandbox](https://github.com/Corveda/PHPSandbox) **(2016)** prevents sandboxed code from running unsafe code
-* [pthreads](https://github.com/krakjoe/pthreads) threading extension for PHP
 * [ri](https://github.com/qw3rtman/ri-php) **(2015)** relative intensity algorithm; helps you see trends in your data by sorting values into tiers that are generated relative to each other
 * [Algorithm](https://github.com/morrisonlevi/Algorithm) composable algorithms for PHP 7+
-* [scalar objects](https://github.com/nikic/scalar_objects) adds support for method calls on primitive types (PHP extension)
 * [Browser.php](https://github.com/MASNathan/Browser.php) **(2016)** detects the user's browser and platform via the user agent
 * [PHP Functional](https://github.com/widmogrod/php-functional) programming elements - Functors, Applicative Functors and Monads
 * [SuperClosure](https://github.com/jeremeamia/super_closure) serializes closures
@@ -140,9 +155,13 @@ Each category is sorted by date added, descending.
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
 ## Code analysis tools
+* [PHP Security Scanner](https://github.com/ircmaxell/php-security-scanner) **(2015)**
+* [Tuli](https://github.com/ircmaxell/Tuli) **(2015)** static analysis engine
 * [Kint](https://github.com/kint-php/kint) debugging helper
 
 ## Other tools
+* [PHP Autoload Builder](https://github.com/theseer/Autoload) lightweight namespace-aware autoload generator and phar archive builder 
+* [PHP Compiler](https://github.com/ircmaxell/php-compiler) **(2015)** compiles php code.
 * [phpDox](https://github.com/theseer/phpdox) documentation generator using standard technology (SRC, DOCBLOCK, XML and XSLT)
 * [Sami](https://github.com/FriendsOfPHP/Sami) an API documentation generator
 * [flip](https://github.com/billschaller/flip) **(2016)** a table flipping emoji -- much useless
@@ -167,6 +186,7 @@ Each category is sorted by date added, descending.
 # Sass / SCSS
 
 # CSS
+* [Resizing navigation menu](https://github.com/kickdrop/resizing-navigation-menu) **(2014)** includes jQuery snippet
 
 # JS
 ## Vanilla libraries
@@ -186,6 +206,7 @@ Each category is sorted by date added, descending.
 * [xTuple](https://github.com/xtuple/xtuple-admin-utility) ERP+CRM (server installer)
 
 # Web front-end packages
+* [Material Design Lite](https://github.com/google/material-design-lite)
 * [Startup framework](https://github.com/designmodo/startup-demo) for designing a site for your startup
 * [Flat UI Free design framework](https://github.com/designmodo/Flat-UI) (html/css3/less/js) based on Bootstrap
 
@@ -202,10 +223,14 @@ Each category is sorted by date added, descending.
 * [CockroachDB](https://github.com/cockroachdb/cockroach) open source, cloud-native SQL database
 
 # C
+* [User Operations for Zend](https://github.com/krakjoe/uopz) PHP extension focused on providing utilities to aid with unit testing PHP code
+* [pthreads](https://github.com/krakjoe/pthreads) threading extension for PHP
+* [scalar objects](https://github.com/nikic/scalar_objects) adds support for method calls on primitive types (PHP extension)
 * [PHP](https://github.com/php/php-src) language
 * [HexChat](https://github.com/hexchat/hexchat)
 
 # C++
+* [InspIRCd](https://github.com/inspircd/inspircd) modular IRCd
 * [Sal](https://github.com/LemonPi/sal) **(2016)** algorithms and data structures
 * [xTuple](https://github.com/xtuple/qt-client) desktop client
 
@@ -220,12 +245,15 @@ Each category is sorted by date added, descending.
 # Linux
 
 # macOS
+* [360Controller](https://github.com/360Controller/360Controller) driver for Xbox 360/One controllers
 * [dotfiles](https://github.com/mathiasbynens/dotfiles) sensible hacker defaults
 
 # Windows
 * [GDIPP](https://github.com/CoolOppo/GDIPP) **(2015)** improved replacement for Windows' text rendering engine
 
 # Educational
+* [Learn TT](https://github.com/jozefg/learn-tt) resources for learning type theory and adjacent fields
+* [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) that have a high probability of causing issues when used as user-input data
 * [iOS Guides](https://github.com/codepath/ios_guides) **(2016)**
 * [OS Tutorial](https://github.com/cfenollosa/os-tutorial) how to create an operating system from scratch
 * [Awesome AppSec](https://github.com/paragonie/awesome-appsec) resources for learning about application security
@@ -244,6 +272,7 @@ Each category is sorted by date added, descending.
 * [Hackathon Organizer Guide](https://github.com/hellyeah/hackathon-organizer-guide) **(2014)**
 
 # Specs
+* [UAP Core](https://github.com/ua-parser/uap-core) regex file necessary to build language ports of Browserscope's user agent parser (see [Misc. libraries](#misc-libraries) for the PHP implementation)
 * [Siren](https://github.com/kevinswiber/siren) Structured Interface for Representing ENtities - a hypermedia specification
 * [JSON API](https://github.com/json-api/json-api)
 * [TOML](https://github.com/toml-lang/toml) language for configuration files
