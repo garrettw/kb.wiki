@@ -7,6 +7,10 @@ Each category is sorted by date added, descending.
     * [CLI](#cli)
   * [Frameworks](#frameworks)
   * [Framework components](#framework-components)
+    * [Routers](#routers)
+    * [ORMs](#orms)
+    * [PSR-7/Request and Response](#psr-7-request-and-response)
+    * [Other](#other)
   * [Misc. libraries](#misc-libraries)
   * [Design patterns](#design-patterns)
   * [Code analysis tools](#code-analysis-tools)
@@ -18,7 +22,7 @@ Each category is sorted by date added, descending.
   * [Vanilla libraries](#vanilla-libraries)
   * [jQuery libraries](#jquery-libraries)
   * [JSON](#json)
-  * [Other](#other)
+  * [Other](#other-1)
 * [Node apps](#node-apps)
 * [Web front-end packages](#web-front-end-packages)
 * [Ruby](#ruby)
@@ -84,33 +88,40 @@ Each category is sorted by date added, descending.
 * [ReactPHP](https://github.com/reactphp/react)
 
 ## Framework components
-* [Kit URL Parser](https://github.com/Riimu/Kit-UrlParser) RFC 3986 compliant url parsing library with PSR-7 Uri component
-* [Transphporm](https://github.com/Level-2/Transphporm) templating engine using CSS-like syntax and XML
-* [Arbiter](https://github.com/arbiterphp/Arbiter.Arbiter) PSR-7 Action system for Action-Domain-Responder
-* [zend-expressive](https://github.com/zendframework/zend-expressive) PSR-7 middleware in minutes
-* [file](https://github.com/amphp/file) allows non-blocking access to the filesystem for Amp
-* [Whoops](https://github.com/filp/whoops) PHP errors for cool kids
+### Routers
 * [Phroute](https://github.com/mrjgreen/phroute) super fast PHP router, with route parameters, restful controllers, filters and reverse routing
 * [Walkway](https://github.com/mindplay-dk/walkway) **(2016)** elegant, modular router
+* [FastRoute](https://github.com/nikic/FastRoute) by nikic
+* [DonatJ's router](https://github.com/CorpusPHP/Router)
+
+### ORMs
 * [Analogue](https://github.com/analogueorm/analogue) Data Mapper ORM
-* [Artax](https://github.com/amphp/artax) async HTTP/1.1 client for the Amp framework
+* [Spot](https://github.com/spotorm/spot2) Data Mapper ORM
+* [Maphper](https://github.com/Level-2/Maphper) is an ORM using the Data Mapper design pattern
+* [Respect Relational](https://github.com/Respect/Relational) **(2015)** ORM
+* [Doctrine2 ORM](https://github.com/doctrine/doctrine2)
+
+### PSR-7/Request and Response
+* [Arbiter](https://github.com/arbiterphp/Arbiter.Arbiter) PSR-7 Action system for Action-Domain-Responder
+* [zend-expressive](https://github.com/zendframework/zend-expressive) PSR-7 middleware in minutes
 * [Relay](https://github.com/relayphp/Relay.Relay) PSR-7 middleware dispatcher
+* [Request](https://github.com/hinchley/Request) **(2012)** HTTP wrapper
+* [Sabre-HTTP](https://github.com/fruux/sabre-http) request/response library
+* [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
+
+### Other
+* [Kit URL Parser](https://github.com/Riimu/Kit-UrlParser) RFC 3986 compliant url parsing library with PSR-7 Uri component
+* [Transphporm](https://github.com/Level-2/Transphporm) templating engine using CSS-like syntax and XML
+* [file](https://github.com/amphp/file) allows non-blocking access to the filesystem for Amp
+* [Whoops](https://github.com/filp/whoops) PHP errors for cool kids
+* [Artax](https://github.com/amphp/artax) async HTTP/1.1 client for the Amp framework
 * [Gatekeeper](https://github.com/psecio/gatekeeper) **(2016)** authentication and authorization library
 * [Auryn](https://github.com/rdlowrey/auryn) IoC dependency injector
-* [FastRoute](https://github.com/nikic/FastRoute) by nikic
 * [Tardis](https://github.com/computeiros/Tardis) **(2016)** multi-driver cache library
 * [Enabler](https://github.com/ssola/enabler) **(2014)** feature flag library
 * [Matryoshka](https://github.com/iFixit/Matryoshka) **(2016)** multi-driver cache library
-* [Spot](https://github.com/spotorm/spot2) Data Mapper ORM
-* [Request](https://github.com/hinchley/Request) **(2012)** HTTP wrapper
-* [Sabre-HTTP](https://github.com/fruux/sabre-http) request/response library
-* [Maphper](https://github.com/Level-2/Maphper) is an ORM using the Data Mapper design pattern
-* [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
-* [Respect Relational](https://github.com/Respect/Relational) **(2015)** ORM
 * [Respect Rest](https://github.com/Respect/Rest) **(2016)** controller/API
 * [Respect Validation](https://github.com/Respect/Validation)
-* [DonatJ's router](https://github.com/CorpusPHP/Router)
-* [Doctrine2 ORM](https://github.com/doctrine/doctrine2)
 * [Dice](https://github.com/Level-2/Dice) dependency injection container
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
