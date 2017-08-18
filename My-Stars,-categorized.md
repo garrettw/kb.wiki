@@ -9,7 +9,7 @@ Each category is sorted by date added, descending.
   * [Framework components](#framework-components)
     * [Routers](#routers)
     * [ORMs](#orms)
-    * [PSR-7/Request and Response](#psr-7-request-and-response)
+    * [PSR-7/Request and Response](#psr-7request-and-response)
     * [Other](#other)
   * [Misc. libraries](#misc-libraries)
   * [Design patterns](#design-patterns)
