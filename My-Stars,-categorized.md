@@ -42,6 +42,7 @@ Each category is sorted by date added, descending.
 # PHP
 ## Applications
 ### Web
+* [RainLoop](https://github.com/RainLoop/rainloop-webmail) simple, modern, fast webmail client
 * [b2evolution](https://github.com/b2evolution/b2evolution) CMS
 * [Flarum](https://github.com/flarum/flarum) delightfully simple forum software
 * [Leantime](https://github.com/Leantime/leantime) **(2016)** project management designed for small teams and companies; tasks, projects, timesheets and leads
@@ -59,6 +60,7 @@ Each category is sorted by date added, descending.
 * [DokuWiki](https://github.com/splitbrain/dokuwiki)
 
 ### CLI
+* [Aerys](https://github.com/amphp/aerys) non-blocking HTTP application, WebSocket and file server
 * [Wild](https://github.com/WildPHP/Wild-IRC-Bot) IRC bot
 * [GoTTY](https://github.com/yudai/gotty) shares your terminal as a web app
 * [Toad](https://github.com/Jamonek/Toad) **(2015)** old IRC bot using SmartIRC class
@@ -110,6 +112,8 @@ Each category is sorted by date added, descending.
 * [Requests](https://github.com/rmccue/Requests) **(2016)** an HTTP Request library
 
 ### Other
+* [Swivel](https://github.com/zumba/swivel) **(2016)** strategy-driven feature flag library; useful for incremental feature rollout and A/B testing
+* [lock](https://github.com/BeatSwitch/lock) **(2016)** ACL package
 * [Kit URL Parser](https://github.com/Riimu/Kit-UrlParser) RFC 3986 compliant url parsing library with PSR-7 Uri component
 * [Transphporm](https://github.com/Level-2/Transphporm) templating engine using CSS-like syntax and XML
 * [file](https://github.com/amphp/file) allows non-blocking access to the filesystem for Amp
@@ -126,6 +130,13 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Misc. libraries
+* [Symfony Polyfill](https://github.com/symfony/polyfill) library
+* [Humanizer](https://github.com/coduo/php-humanizer) string manipulation library for converting code things into readable things
+* [Doorman](https://github.com/asyncphp/doorman) child process management (Also see: Icicle, React)
+* [Remit](https://github.com/asyncphp/remit) **(2015)** event emitter API allowing bi-directional communication between processes and across multiple servers
+* [GitHub API client](https://github.com/KnpLabs/php-github-api)
+* [Arrayzy](https://github.com/bocharsky-bw/Arrayzy) **(2016)** arrays on OO steroids
+* [Stringy](https://github.com/danielstjules/Stringy) string-manipulation library supporting multibyte
 * [Emogrifier](https://github.com/jjriv/emogrifier) makes your CSS compatible with more email clients
 * [Signal Handler](https://github.com/Seldaek/signal-handler) **(2016)** for *nix that silently fails on Windows
 * [Fast Priority Queue](https://github.com/ezimuel/FastPriorityQueue) **(2015)** alternative to SplPriorityQueue which is broken
@@ -177,8 +188,9 @@ Each category is sorted by date added, descending.
 * [PHP Stream Objects](https://github.com/Viper-7/PSO)
 
 ## Design patterns
+* [State](https://github.com/sebastianbergmann/state) **(2014)** allows an object to alter its behavior when its internal state changes
 * [Container Interop](https://github.com/container-interop/container-interop) sets a standard interface for DICs
-* [ADR](https://github.com/pmjones/adr)
+* [ADR](https://github.com/pmjones/adr) is MVC adapted for the web
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
 ## Code analysis tools
@@ -203,6 +215,7 @@ Each category is sorted by date added, descending.
 * [Viper7's code snippets](https://github.com/Viper-7/Snippets) **(2015)**
 
 ## Educational
+* [Async Talk Examples](https://github.com/steverhoades/async-talk-examples) **(2016)**
 * [User Agent Parser Benchmarks](https://github.com/kenjis/user-agent-parser-benchmarks) **(2015)**
 * [PHP ORM Benchmarks](https://github.com/kenjis/php-orm-benchmark) **(2015)**
 * [PHP DI Benchmarks](https://github.com/TomBZombie/php-dependency-injection-benchmarks) **(2016)**
@@ -245,6 +258,7 @@ Each category is sorted by date added, descending.
 * [Diaspora](https://github.com/diaspora/diaspora)
 
 # Python
+* [DPLeague](https://github.com/mRokita/DPLeague) **(2015)** DP:PB2 server bot that will run a match
 * [Tilde Description Protocol](https://github.com/williamjacksn/tilde-description-protocol) **(2015)** generates a JSON server info document
 * [0bin](https://github.com/sametmax/0bin) client-side encrypted pastebin
 * [QuickRent](https://github.com/mRokita/QuickRent) helps you rent a _Digital Paint: Paintball 2_ match server 
@@ -257,6 +271,7 @@ Each category is sorted by date added, descending.
 * [Android Lollipop exercise](https://github.com/codepath/android-lollipop-exercise)
 
 # C
+* [tz](https://github.com/eggert/tz) time zone data
 * [Tox](https://github.com/irungentoo/toxcore) secure configuration-free P2P Skype replacement
 * [User Operations for Zend](https://github.com/krakjoe/uopz) PHP extension focused on providing utilities to aid with unit testing PHP code
 * [pthreads](https://github.com/krakjoe/pthreads) threading extension for PHP
@@ -265,6 +280,7 @@ Each category is sorted by date added, descending.
 * [HexChat](https://github.com/hexchat/hexchat)
 
 # C++
+* [comp-m2](https://github.com/gto76/comp-m2) simple 4-bit virtual computer
 * [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines) are a set of tried-and-true guidelines, rules, and best practices about coding in C++
 * [InspIRCd](https://github.com/inspircd/inspircd) modular IRCd
 * [Sal](https://github.com/LemonPi/sal) **(2016)** algorithms and data structures
@@ -315,6 +331,7 @@ Each category is sorted by date added, descending.
 * [Hackathon Organizer Guide](https://github.com/hellyeah/hackathon-organizer-guide) **(2014)**
 
 # Specs
+* [Handbook](https://github.com/clef/handbook) employee handbook built for inclusion
 * [UAP Core](https://github.com/ua-parser/uap-core) regex file necessary to build language ports of Browserscope's user agent parser (see [Misc. libraries](#misc-libraries) for the PHP implementation)
 * [Siren](https://github.com/kevinswiber/siren) Structured Interface for Representing ENtities - a hypermedia specification
 * [JSON API](https://github.com/json-api/json-api)
