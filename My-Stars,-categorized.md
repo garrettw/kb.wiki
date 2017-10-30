@@ -134,6 +134,7 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Misc. libraries
+* [TRex-Reflection](https://github.com/Raphhh/trex-reflection) allows reflection on callables and variable types
 * [Acclimate](https://github.com/AcclimateContainer/acclimate-container) provides a common IoC/DIC interface allowing your code to easily adapt to any container
 * [UTF-8](https://github.com/tchwork/utf8), Unicode and grapheme clusters that are portable and performant
 * [BCC Enumerable Utility](https://github.com/michelsalib/BCCEnumerableUtility) **(2015)** provides an easy way to manipulate strings and collections
@@ -201,12 +202,14 @@ Each category is sorted by date added, descending.
 * [PHP long polling](https://github.com/panique/php-long-polling) example **(2015)**
 
 ## Code analysis tools
+* [Slevomat Coding Standard](https://github.com/slevomat/coding-standard) add-ons for PHP_CodeSniffer
 * [Webgrind](https://github.com/jokkedk/webgrind) a web frontend for Xdebug profiling
 * [PHP Security Scanner](https://github.com/ircmaxell/php-security-scanner) **(2015)**
 * [Tuli](https://github.com/ircmaxell/Tuli) **(2015)** static analysis engine
 * [Kint](https://github.com/kint-php/kint) debugging helper
 
 ## Other tools
+* [PhpBench](https://github.com/phpbench/phpbench) code benchmarking framework
 * [Static Review](https://github.com/sjparkinson/static-review) extendible framework for version control hooks
 * [PHP Autoload Builder](https://github.com/theseer/Autoload) lightweight namespace-aware autoload generator and phar archive builder 
 * [PHP Compiler](https://github.com/ircmaxell/php-compiler) **(2015)** compiles php code.
@@ -317,6 +320,8 @@ Each category is sorted by date added, descending.
 * [GDIPP](https://github.com/CoolOppo/GDIPP) **(2015)** improved replacement for Windows' text rendering engine
 
 # Educational
+* [FiraCode](https://github.com/tonsky/FiraCode) programming font with special ligatures
+* [AlgoWiki](https://github.com/vicky002/AlgoWiki) contains links and resources on different CS topics
 * [Cheatsheets](https://github.com/jshaw87/Cheatsheets) for pen. testing/security
 * [Inc](https://github.com/namin/inc) **(2014)** an incrementally-developed Scheme-to-x86 compiler
 * [Awesome Electron](https://github.com/sindresorhus/awesome-electron) guides
