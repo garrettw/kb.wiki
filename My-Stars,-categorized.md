@@ -134,6 +134,7 @@ Each category is sorted by date added, descending.
 * [Doctrine DBAL](https://github.com/doctrine/dbal)
 
 ## Misc. libraries
+* [XMarkDown](https://github.com/Level-2/XMarkDown) **(2016)** parses a Markdown document into a DomDocument object
 * [TRex-Reflection](https://github.com/Raphhh/trex-reflection) allows reflection on callables and variable types
 * [Acclimate](https://github.com/AcclimateContainer/acclimate-container) provides a common IoC/DIC interface allowing your code to easily adapt to any container
 * [UTF-8](https://github.com/tchwork/utf8), Unicode and grapheme clusters that are portable and performant
@@ -276,6 +277,8 @@ Each category is sorted by date added, descending.
 * [QuickRent](https://github.com/mRokita/QuickRent) helps you rent a _Digital Paint: Paintball 2_ match server 
 
 # Go
+* [awesome-go](https://github.com/avelino/awesome-go) curated list of Go projects
+* [tcgif](https://github.com/donatj/tcgif) **(2016)** generates 24-bit GIFs from JPEGs using multiple frames
 * [walk](https://github.com/lxn/walk) Windows GUI toolkit
 * [CockroachDB](https://github.com/cockroachdb/cockroach) open source, cloud-native SQL database
 
@@ -305,6 +308,7 @@ Each category is sorted by date added, descending.
 * [TorChat](https://github.com/prof7bit/TorChat)
 
 # Github
+* [mention-bot](https://github.com/facebook/mention-bot) helps large-project contributors not be bombarded with irrelevant notifications
 
 # Linux
 * [icmptunnel](https://github.com/DhavalKapil/icmptunnel) transparently tunnels your IP traffic through ICMP echo and reply packets
